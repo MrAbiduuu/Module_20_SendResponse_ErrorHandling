@@ -2,6 +2,7 @@ import cookieParser from "cookie-parser";
 import cors from "cors";
 import express, { type Request, type Response } from "express";
 import { userRoutes } from "./modules/user/user.routes";
+import { sendResponse } from "./utilities/sendResponse";
 
 export const app = express();
 
@@ -16,10 +17,11 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.get("/", (_req: Request, res: Response) => {
-  res.status(200).json({
+  sendResponse(res, {
+    statusCode: 200,
     success: true,
     message: "This is root route",
-    author: "PH",
+    data: { author: "PH" },
   });
 });
 
