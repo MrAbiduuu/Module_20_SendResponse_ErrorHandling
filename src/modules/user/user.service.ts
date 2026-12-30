@@ -1,9 +1,9 @@
-import type { NewUser } from "../../db/schema/users";
-import * as userRepository from "./user.repository";
+import type { NewUser } from "@/db/schema/users";
+import * as userRepository from "@/modules/user/user.repository";
 import type {
   CreateUserInputType,
   UpdateUserInputType,
-} from "./user.validation";
+} from "@/modules/user/user.validation";
 
 export const getAllUsers = () => {
   return userRepository.findAll();

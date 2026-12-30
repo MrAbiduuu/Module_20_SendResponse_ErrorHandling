@@ -1,4 +1,4 @@
-import { createUserSchema } from "../modules/user/user.validation";
+import { createUserSchema } from "@/modules/user/user.validation";
 
 const res = createUserSchema.safeParse({
   name: "    ",

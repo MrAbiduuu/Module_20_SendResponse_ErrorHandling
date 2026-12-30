@@ -4,6 +4,7 @@
   "description": "Taskflow — Express 5, TypeScript, and Drizzle ORM REST API",
   "main": "server.js",
   "scripts": {
+    "typecheck": "tsc --noEmit",
     "dev": "tsx watch src/server.ts",
     "check": "biome check",
     "db:generate": "drizzle-kit generate",

@@ -1,6 +1,6 @@
 import type { Request, Response } from "express";
-import { sendResponse } from "../../utilities/sendResponse";
-import * as userService from "./user.service";
+import { sendResponse } from "@/utilities/sendResponse";
+import * as userService from "@/modules/user/user.service";
 
 export const createUser = async (req: Request, res: Response) => {
   const result = await userService.createUser(req.body);
@@ -86,7 +86,7 @@ export const deleteUser = async (req: Request, res: Response) => {
 
   sendResponse(res, {
     statusCode: 200,
-    success: true,
+     success: true,
     message: "User deleted successfully",
     data: user,
   });
