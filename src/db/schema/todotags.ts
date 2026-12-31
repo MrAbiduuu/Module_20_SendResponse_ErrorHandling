@@ -3,7 +3,7 @@ import { tagsTable } from "./tags";
 import { todosTable } from "./todos";
 
 export const todoTagsTable = pgTable(
-  "tags",
+  "todo_tags",
   {
     todoId: integer("todo_id")
       .notNull()
