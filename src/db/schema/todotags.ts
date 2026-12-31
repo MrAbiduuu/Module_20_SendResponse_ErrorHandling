@@ -1,5 +1,4 @@
-import { primaryKey } from "drizzle-orm/cockroach-core";
-import { integer, pgTable } from "drizzle-orm/pg-core";
+import { integer, pgTable, primaryKey } from "drizzle-orm/pg-core";
 import { tagsTable } from "./tags";
 import { todosTable } from "./todos";
 
