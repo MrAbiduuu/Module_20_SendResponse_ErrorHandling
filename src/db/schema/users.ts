@@ -1,6 +1,6 @@
 import { integer, pgTable, varchar } from "drizzle-orm/pg-core";
 
-export const userTable = pgTable("users", {
+export const usersTable = pgTable("users", {
   id: integer().primaryKey().generatedAlwaysAsIdentity(),
   name: varchar({ length: 255 }).notNull(),
   age: integer().notNull(),
@@ -11,7 +11,7 @@ export const userTable = pgTable("users", {
 // Drizzle will create interface on its own no need o create manually
 
 // for creating : includes id
-export type User = typeof userTable.$inferSelect;
+export type User = typeof usersTable.$inferSelect;
 
 // for updating excludes id
-export type NewUser = typeof userTable.$inferInsert;
+export type NewUser = typeof usersTable.$inferInsert;
